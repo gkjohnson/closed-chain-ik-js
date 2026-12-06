@@ -59,26 +59,26 @@
   },
   "homepage": "https://github.com/gkjohnson/closed-chain-ik-js#readme",
   "dependencies": {
-    "gl-matrix": "^3.3.0",
+    "gl-matrix": "^3.4.4",
     "linear-solve": "^1.2.1",
     "svd-js": "^1.1.1"
   },
   "devDependencies": {
-    "@eslint/js": "^9.0.0",
-    "@types/three": "^0.178.0",
-    "@vitest/eslint-plugin": "^1.5.0",
+    "@eslint/js": "^9.39.5",
+    "@types/three": "^0.187.0",
+    "@vitest/eslint-plugin": "^1.6.28",
     "eslint-config-mdcs": "^5.0.0",
     "eslint-plugin-jsdoc": "^50.8.0",
     "globals": "^16.5.0",
     "jsdoc": "^4.0.5",
     "three": "^0.178.0",
-    "typescript": "^5.9.2",
-    "typescript-eslint": "^8.48.1",
-    "urdf-loader": "^0.12.6",
-    "xacro-parser": "^0.2.3",
-    "vite": "^8.0.16",
-    "three-mesh-bvh": "^0.9.1",
-    "vitest": "^4.0.14"
+    "three-mesh-bvh": "^0.9.18",
+    "typescript": "~6.0",
+    "typescript-eslint": "^8.74.0",
+    "urdf-loader": "^0.12.7",
+    "vite": "^8.4.1",
+    "vitest": "^4.0.14",
+    "xacro-parser": "^0.2.3"
   },
   "peerDependencies": {
     "three": ">=0.159.0",

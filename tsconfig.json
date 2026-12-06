@@ -1,6 +1,5 @@
 {
   "compilerOptions": {
-    "baseUrl": ".",
     "noEmit": true,
     "strict": true,
     "noUnusedParameters": true,
